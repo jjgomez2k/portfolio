@@ -2,7 +2,7 @@
 
 [![Deploy to GitHub Pages](https://github.com/jjgomez2k/jjgomez2k.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/jjgomez2k/jjgomez2k.github.io/actions)
 
-Personal portfolio website for **Juan Jose Gomez Martinuzzo** — Senior Full Stack Developer with 5+ years of experience in .NET, Python, Java, Node.js, React, and AWS.
+Personal portfolio website for **Juan Jose Gomez Martinuzzo** — Senior Software Engineer with 6+ years of experience architecting distributed systems, cloud platforms (AWS, Azure, OpenShift), data engineering (Snowflake, ETL), and AI-augmented workflows.
 
 ## Live Site
 
@@ -29,13 +29,13 @@ Personal portfolio website for **Juan Jose Gomez Martinuzzo** — Senior Full St
 ```
 ├── index.html          # Single-page portfolio layout
 ├── style.css           # All styles (custom properties, responsive, animations)
-├── script.js           # i18n, theme toggle, scroll effects, contact form
+├── script.js           # i18n, theme toggle, scroll effects
+├── resume.pdf          # Professional resume (PDF)
 ├── CNAME               # Custom domain (jjgmartinuzzo.com)
 ├── LICENSE             # GPLv3
-├── .github/
-│   └── workflows/
-│       └── deploy.yml  # GitHub Actions deployment workflow
-└── resume.txt          # Professional resume
+└── .github/
+    └── workflows/
+        └── deploy.yml  # GitHub Actions deployment workflow
 ```
 
 ## Sections
@@ -43,9 +43,10 @@ Personal portfolio website for **Juan Jose Gomez Martinuzzo** — Senior Full St
 - **Hero** — Name, title, location, quick bio, CTA buttons
 - **About** — Bio, languages, stats (years, projects, languages, technologies)
 - **Experience** — Work history with tech stacks and highlights
+- **Architecture** — Distributed system case studies and interactive visual pipeline flows (Snowflake, AWS Event-Driven, OpenShift)
 - **Skills** — Categorized skills by domain
 - **Projects** — Project cards with tags and links
-- **Contact** — Email, LinkedIn, and phone
+- **Contact** — Email, LinkedIn, and GitHub
 
 ## Local Development
 

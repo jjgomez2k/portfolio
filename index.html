@@ -3,7 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Juan Jose Gomez Martinuzzo | Full Stack Developer - .NET, Python, Java, Node.js, React, AWS">
+  <meta name="description" content="Juan Jose Gomez Martinuzzo | Senior Software Engineer - .NET, Python, Java, Cloud Architecture, Distributed Systems, AI-Augmented Engineering">
+  <meta name="author" content="Juan Jose Gomez Martinuzzo">
+  <link rel="canonical" href="https://jjgmartuzzo.com/">
+
+  <!-- Open Graph / LinkedIn / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jjgmartuzzo.com/">
+  <meta property="og:title" content="Juan Jose Gomez Martinuzzo | Senior Software Engineer">
+  <meta property="og:description" content="Senior Software Engineer specializing in distributed systems, mission-critical cloud platforms (.NET, Python, Java, AWS), enterprise data architecture (Snowflake, ETL), and AI-augmented workflows.">
+  <meta property="og:site_name" content="Juan Jose Gomez Martinuzzo Portfolio">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://jjgmartuzzo.com/">
+  <meta name="twitter:title" content="Juan Jose Gomez Martinuzzo | Senior Software Engineer">
+  <meta name="twitter:description" content="Senior Software Engineer specializing in distributed systems, mission-critical cloud platforms (.NET, Python, Java, AWS), enterprise data architecture (Snowflake, ETL), and AI-augmented workflows.">
+
   <title>Juan Jose Gomez Martinuzzo | Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -14,6 +30,7 @@
     <ul class="nav-links">
       <li><a href="#about" data-i18n="nav.about"></a></li>
       <li><a href="#experience" data-i18n="nav.experience"></a></li>
+      <li><a href="#architecture" data-i18n="nav.architecture"></a></li>
       <li><a href="#skills" data-i18n="nav.skills"></a></li>
       <li><a href="#projects" data-i18n="nav.projects"></a></li>
       <li><a href="#contact" data-i18n="nav.contact"></a></li>
@@ -45,6 +62,7 @@
       <p class="hero-desc" data-i18n="hero.desc"></p>
       <div class="hero-actions">
         <a href="#projects" class="hero-btn" data-i18n="hero.cta_projects"></a>
+        <a href="resume.pdf" target="_blank" class="hero-btn outline" data-i18n="hero.cta_resume"></a>
         <a href="#contact" class="hero-btn outline" data-i18n="hero.cta_contact"></a>
       </div>
     </div>
@@ -85,7 +103,7 @@
           <span data-i18n="about.stat_lang"></span>
         </div>
         <div class="stat-unit">
-          <h3><span class="stat-number" data-count="12">12</span><span>+</span></h3>
+          <h3><span class="stat-number" data-count="15">15</span><span>+</span></h3>
           <span data-i18n="about.stat_techs"></span>
         </div>
       </div>
@@ -185,6 +203,146 @@
     </div>
   </section>
 
+  <!-- Architecture & Case Studies Section -->
+  <section id="architecture">
+    <div class="section-label" data-i18n="nav.architecture"></div>
+    <h2 class="section-title" data-i18n="arch.title"></h2>
+    <p class="section-subtitle" data-i18n="arch.subtitle"></p>
+    <div class="arch-grid">
+      <!-- Case Study 1: Snowflake Data Modernization -->
+      <div class="arch-card">
+        <div class="arch-card-header">
+          <h3 data-i18n="arch.cs1_title"></h3>
+          <span class="arch-badge" data-i18n="arch.cs1_badge"></span>
+        </div>
+        <p class="arch-desc" data-i18n="arch.cs1_desc"></p>
+        <div class="arch-flow-wrapper">
+          <div class="arch-flow-title" data-i18n="arch.flow_label"></div>
+          <div class="arch-flow">
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs1_node1_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs1_node1_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs1_node2_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs1_node2_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs1_node3_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs1_node3_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs1_node4_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs1_node4_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs1_node5_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs1_node5_tech"></span>
+            </div>
+          </div>
+        </div>
+        <ul class="arch-highlights">
+          <li class="arch-highlight-item" data-i18n="arch.cs1_hl1"></li>
+          <li class="arch-highlight-item" data-i18n="arch.cs1_hl2"></li>
+          <li class="arch-highlight-item" data-i18n="arch.cs1_hl3"></li>
+          <li class="arch-highlight-item" data-i18n="arch.cs1_hl4"></li>
+        </ul>
+      </div>
+
+      <!-- Case Study 2: Event-Driven Banking Microservices -->
+      <div class="arch-card">
+        <div class="arch-card-header">
+          <h3 data-i18n="arch.cs2_title"></h3>
+          <span class="arch-badge" data-i18n="arch.cs2_badge"></span>
+        </div>
+        <p class="arch-desc" data-i18n="arch.cs2_desc"></p>
+        <div class="arch-flow-wrapper">
+          <div class="arch-flow-title" data-i18n="arch.flow_label"></div>
+          <div class="arch-flow">
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs2_node1_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs2_node1_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs2_node2_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs2_node2_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs2_node3_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs2_node3_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs2_node4_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs2_node4_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs2_node5_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs2_node5_tech"></span>
+            </div>
+          </div>
+        </div>
+        <ul class="arch-highlights">
+          <li class="arch-highlight-item" data-i18n="arch.cs2_hl1"></li>
+          <li class="arch-highlight-item" data-i18n="arch.cs2_hl2"></li>
+          <li class="arch-highlight-item" data-i18n="arch.cs2_hl3"></li>
+          <li class="arch-highlight-item" data-i18n="arch.cs2_hl4"></li>
+        </ul>
+      </div>
+
+      <!-- Case Study 3: Loan Origination Engine on OpenShift -->
+      <div class="arch-card">
+        <div class="arch-card-header">
+          <h3 data-i18n="arch.cs3_title"></h3>
+          <span class="arch-badge" data-i18n="arch.cs3_badge"></span>
+        </div>
+        <p class="arch-desc" data-i18n="arch.cs3_desc"></p>
+        <div class="arch-flow-wrapper">
+          <div class="arch-flow-title" data-i18n="arch.flow_label"></div>
+          <div class="arch-flow">
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs3_node1_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs3_node1_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs3_node2_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs3_node2_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs3_node3_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs3_node3_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs3_node4_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs3_node4_tech"></span>
+            </div>
+            <span class="arch-arrow">→</span>
+            <div class="arch-node">
+              <span class="arch-node-name" data-i18n="arch.cs3_node5_name"></span>
+              <span class="arch-node-tech" data-i18n="arch.cs3_node5_tech"></span>
+            </div>
+          </div>
+        </div>
+        <ul class="arch-highlights">
+          <li class="arch-highlight-item" data-i18n="arch.cs3_hl1"></li>
+          <li class="arch-highlight-item" data-i18n="arch.cs3_hl2"></li>
+          <li class="arch-highlight-item" data-i18n="arch.cs3_hl3"></li>
+          <li class="arch-highlight-item" data-i18n="arch.cs3_hl4"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <!-- Skills Section -->
   <section id="skills">
     <div class="section-label" data-i18n="nav.skills"></div>
@@ -214,7 +372,7 @@
         <div class="skill-item">
           <span data-i18n="skills.cat1_skill4_name"></span>
           <div class="skill-track">
-            <div class="skill-fill" style="--level: 80%"></div>
+            <div class="skill-fill" style="--level: 88%"></div>
           </div>
         </div>
       </div>
@@ -241,7 +399,7 @@
         <div class="skill-item">
           <span data-i18n="skills.cat2_skill4_name"></span>
           <div class="skill-track">
-            <div class="skill-fill" style="--level: 80%"></div>
+            <div class="skill-fill" style="--level: 85%"></div>
           </div>
         </div>
       </div>
@@ -256,19 +414,19 @@
         <div class="skill-item">
           <span data-i18n="skills.cat3_skill2_name"></span>
           <div class="skill-track">
-            <div class="skill-fill" style="--level: 85%"></div>
+            <div class="skill-fill" style="--level: 90%"></div>
           </div>
         </div>
         <div class="skill-item">
           <span data-i18n="skills.cat3_skill3_name"></span>
           <div class="skill-track">
-            <div class="skill-fill" style="--level: 80%"></div>
+            <div class="skill-fill" style="--level: 88%"></div>
           </div>
         </div>
         <div class="skill-item">
           <span data-i18n="skills.cat3_skill4_name"></span>
           <div class="skill-track">
-            <div class="skill-fill" style="--level: 75%"></div>
+            <div class="skill-fill" style="--level: 85%"></div>
           </div>
         </div>
       </div>
@@ -405,22 +563,22 @@
         <div class="contact-icon">
           <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
         </div>
-        <h3>Email</h3>
-        <p>Jjgomez2k@gmail.com</p>
+        <h3 data-i18n="contact.contact_card_email_label">Email</h3>
+        <p data-i18n="contact.contact_card_email_addr">Jjgomez2k@gmail.com</p>
       </a>
-      <a href="https://linkedin.com/in/juan-jose-gomez-martinuzzo" target="_blank" class="contact-card">
+      <a href="https://www.linkedin.com/in/juan-jose-gomez-martinuzzo/" target="_blank" class="contact-card">
         <div class="contact-icon">
           <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
         </div>
-        <h3>LinkedIn</h3>
-        <p>linkedin.com/in/juan-jose-gomez-martinuzzo</p>
+        <h3 data-i18n="contact.contact_card_linkedin_label">LinkedIn</h3>
+        <p data-i18n="contact.contact_card_linkedin_link">linkedin.com/in/juan-jose-gomez-martinuzzo</p>
       </a>
       <a href="https://github.com/jjgomez2k" target="_blank" class="contact-card">
         <div class="contact-icon">
           <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
         </div>
-        <h3>GitHub</h3>
-        <p>github.com/jjgomez2k</p>
+        <h3 data-i18n="contact.contact_card_github_label">GitHub</h3>
+        <p data-i18n="contact.contact_card_github_link">github.com/jjgomez2k</p>
       </a>
     </div>
   </section>
