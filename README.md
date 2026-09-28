@@ -30,7 +30,6 @@ Personal portfolio website for **Juan Jose Gomez Martinuzzo** — Senior Softwar
 ├── index.html          # Single-page portfolio layout
 ├── style.css           # All styles (custom properties, responsive, animations)
 ├── script.js           # i18n, theme toggle, scroll effects
-├── resume.pdf          # Professional resume (PDF)
 ├── CNAME               # Custom domain (jjgmartinuzzo.com)
 ├── LICENSE             # GPLv3
 └── .github/
